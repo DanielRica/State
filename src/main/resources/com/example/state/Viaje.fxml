@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.scene.shape.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox alignment="CENTER" spacing="25.0" prefHeight="500.0" prefWidth="350.0"
+      style="-fx-background-color: #F4F7F9; -fx-border-color: #D1D8E0; -fx-border-width: 1;"
+      xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.state.Controllers.ViajeController">
+
+<padding>
+    <Insets bottom="30.0" left="30.0" right="30.0" top="30.0" />
+</padding>
+
+<!-- Header -->
+<VBox alignment="CENTER" spacing="5.0">
+    <Text fill="#2D3436" strokeType="OUTSIDE" strokeWidth="0.0" text="App Viajera">
+        <font>
+            <Font name="System Bold" size="24.0" />
+        </font>
+    </Text>
+    <Text fill="#636E72" strokeType="OUTSIDE" strokeWidth="0.0" text="Logistica &amp; Transporte">
+        <font>
+            <Font size="12.0" />
+        </font>
+    </Text>
+</VBox>
+
+<StackPane fx:id="iconContainer" prefHeight="150.0" prefWidth="150.0">
+    <Circle fx:id="stateCircle" fill="#0984E3" radius="60.0" stroke="WHITE" strokeType="INSIDE" />
+    <!-- Aquí podrías poner un ImageView para los iconos de auto, mapa, check -->
+    <Label fx:id="stateEmoji" text="🚕" style="-fx-font-size: 40px;" />
+</StackPane>
+
+<VBox alignment="CENTER" spacing="10.0" style="-fx-background-color: white; -fx-background-radius: 15; -fx-padding: 20;">
+    <Label fx:id="lblEstado" text="Esperando solicitud..." textFill="#2D3436">
+        <font>
+            <Font name="System Bold" size="16.0" />
+        </font>
+    </Label>
+    <Label fx:id="lblDescripcion" text="Presiona el botón para iniciar" textAlignment="CENTER" textFill="#636E72" wrapText="true" />
+</VBox>
+
+<Button fx:id="btnAccion" mnemonicParsing="false" onAction="#asignar"
+        prefHeight="50.0" prefWidth="250.0"
+        style="-fx-background-color: #2D3436; -fx-text-fill: white; -fx-background-radius: 25; -fx-cursor: hand;"
+        text="ASIGNAR TRANSPORTE">
+    <font>
+        <Font name="System Bold" size="14.0" />
+    </font>
+</Button>
+
+<Label text="ID Viaje: #123456789" textFill="#B2BEC3">
+    <font>
+        <Font size="10.0" />
+    </font>
+</Label>
+
+</VBox>
